@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TransitTN — Tunisia's Smart Public Transport Platform</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-grid"></div>
+<div class="bg-orb orb1"></div>
+<div class="bg-orb orb2"></div>
+<div class="bg-orb orb3"></div>
+
+<!-- ══════════════════════════════════
+     NAVBAR
+══════════════════════════════════ -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    <div class="nav-logo-icon">T</div>
+    <div class="nav-logo-text">Transit<span>TN</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#problem">Problem</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#modules">Modules</a></li>
+    <li><a href="#ai">AI</a></li>
+    <li><a href="#tech">Tech Stack</a></li>
+    <li><a href="#team">Team</a></li>
+  </ul>
+  <button class="nav-cta" onclick="document.getElementById('cta').scrollIntoView({behavior:'smooth'})">Get Started →</button>
+</nav>
+
+<!-- ══════════════════════════════════
+     HERO
+══════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      Tunisia's First Unified Transport Platform
+    </div>
+
+    <h1 class="hero-title">
+      Move.<br>
+      <span class="highlight">Connect.</span><br>
+      <span class="accent">Simplify.</span>
+    </h1>
+
+    <p class="hero-desc">
+      TransitTN is the national smart public transportation platform that digitalizes buses, metro, trains, louages and ferries — giving 4 million daily commuters real-time data, digital payments, and seamless journey planning.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#features" class="btn-primary">Explore Platform →</a>
+      <a href="#comparison" class="btn-outline">Why TransitTN?</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">4M+</span>
+        <span class="stat-label">Daily Trips</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">12</span>
+        <span class="stat-label">Modules</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">5</span>
+        <span class="stat-label">Transport Modes</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">93%</span>
+        <span class="stat-label">AI Precision</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Visual Card -->
+  <div class="hero-visual">
+    <div class="phone-card">
+      <div class="phone-header">
+        <span class="phone-brand">Transit<span>TN</span></span>
+        <div class="phone-status">
+          <span class="status-dot"></span> Système actif
+        </div>
+      </div>
+
+      <div class="route-display">
+        <div class="route-label">Trajet en cours</div>
+        <div class="route-path">
+          <span class="route-dot dot-start"></span>
+          Tunis Centre
+          <div class="route-line"></div>
+          Ariana
+          <span class="route-dot dot-end"></span>
+        </div>
+        <div class="info-row">
+          <div class="info-chip">
+            <span class="chip-val">4 min</span>
+            <span class="chip-key">Arrivée IA</span>
+          </div>
+          <div class="info-chip">
+            <span class="chip-val">QR Billet</span>
+            <span class="chip-key">2.00 TND</span>
+          </div>
+          <div class="info-chip">
+            <span class="chip-val">75%</span>
+            <span class="chip-key">Ligne 14</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="incident-chip">
+        ✅ Incident résolu · L7 Sfax — Alternative suggérée par l'IA
+      </div>
+
+      <div class="mode-chips">
+        <div class="mode-chip active">🚌 Bus</div>
+        <div class="mode-chip active">🚇 Métro</div>
+        <div class="mode-chip">🚂 Train</div>
+        <div class="mode-chip">🚐 Louage</div>
+        <div class="mode-chip">⛴ Batah</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     PROBLEM
+══════════════════════════════════ -->
+<section id="problem">
+  <div style="max-width:1100px;margin:0 auto;">
+    <div class="section-tag reveal">Le Problème</div>
+    <h2 class="section-title reveal">4 millions de trajets/jour.<br>Zéro digitalisation.</h2>
+    <p class="section-desc reveal">Les citoyens tunisiens font face à un réseau de transport public totalement opaque, sans outil numérique fiable.</p>
+
+    <div class="problem-grid">
+      <div class="problem-card reveal">
+        <div class="prob-icon">🚫</div>
+        <div class="prob-title">Aucune info en temps réel</div>
+        <div class="prob-desc">Les passagers ne savent pas si leur bus arrive, ni dans combien de temps. Aucun horaire fiable n'est disponible en ligne.</div>
+      </div>
+      <div class="problem-card reveal">
+        <div class="prob-icon">💵</div>
+        <div class="prob-title">Cash uniquement</div>
+        <div class="prob-desc">Guichets physiques, billets papier, abonnements manuels. Aucun paiement digital ni mobile n'est accepté.</div>
+      </div>
+      <div class="problem-card reveal">
+        <div class="prob-icon">📵</div>
+        <div class="prob-title">Gestion sur papier</div>
+        <div class="prob-desc">Les opérateurs gèrent leurs flottes sur Excel et par téléphone. Les incidents ne sont pas communiqués aux passagers.</div>
+      </div>
+      <div class="problem-card reveal">
+        <div class="prob-icon">🗺</div>
+        <div class="prob-title">Louage invisible</div>
+        <div class="prob-desc">Aucune application mondiale ne couvre le louage. Ce mode essentiel reste totalement absent du numérique.</div>
+      </div>
+      <div class="impact-banner reveal">
+        <span class="impact-arrow">➡</span>
+        <div>
+          <div class="impact-text">Résultat : jusqu'à 45 minutes perdues chaque jour par trajet</div>
+          <div class="impact-sub">Pour 4 millions d'usagers, c'est une perte nationale de productivité colossale.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FEATURES
+══════════════════════════════════ -->
+<section id="features" style="max-width:1200px;margin:0 auto;padding:100px 60px;">
+  <div class="features-header">
+    <div>
+      <div class="section-tag reveal">Solution</div>
+      <h2 class="section-title reveal">Une plateforme.<br>Toutes les fonctionnalités.</h2>
+    </div>
+    <p style="max-width:320px;font-size:14px;color:var(--gray);line-height:1.7;" class="reveal">Conçue pour les passagers, les opérateurs, les agents de terrain et les administrateurs.</p>
+  </div>
+
+  <div class="features-grid">
+    <div class="feature-card reveal" style="--gradient:linear-gradient(90deg,#1565c0,#00b4d8)">
+      <div class="feature-icon fi-cyan">📍</div>
+      <div class="feature-title">Suivi en temps réel</div>
+      <div class="feature-desc">Suivez la position de chaque véhicule en direct. Recevez les heures d'arrivée estimées par l'IA avec une précision de 93%.</div>
+      <div class="feature-badge">Pour les passagers</div>
+    </div>
+    <div class="feature-card reveal" style="--gradient:linear-gradient(90deg,#00b4d8,#00e5a0)">
+      <div class="feature-icon fi-green">🎫</div>
+      <div class="feature-title">Billetterie & QR codes</div>
+      <div class="feature-desc">Achetez vos billets en ligne, générez un QR code sécurisé, et validez à la montée. Fini les files d'attente.</div>
+      <div class="feature-badge">Paiement digital</div>
+    </div>
+    <div class="feature-card reveal" style="--gradient:linear-gradient(90deg,#00e5a0,#00e5ff)">
+      <div class="feature-icon fi-blue">💳</div>
+      <div class="feature-title">Paiement & Portefeuille</div>
+      <div class="feature-desc">Rechargez votre portefeuille via D17 Wallet, carte bancaire ou virement. Gérez vos abonnements mensuels en un clic.</div>
+      <div class="feature-badge">D17 · Carte · Cash</div>
+    </div>
+    <div class="feature-card reveal" style="--gradient:linear-gradient(90deg,#f59e0b,#ef4444)">
+      <div class="feature-icon fi-gold">⚠️</div>
+      <div class="feature-title">Incidents & Terrain</div>
+      <div class="feature-desc">Les agents signalent les incidents en temps réel. La plateforme suggère automatiquement des itinéraires alternatifs aux passagers.</div>
+      <div class="feature-badge">Réponse terrain</div>
+    </div>
+    <div class="feature-card reveal" style="--gradient:linear-gradient(90deg,#ec4899,#1565c0)">
+      <div class="feature-icon fi-pink">🤖</div>
+      <div class="feature-title">Détection de fraude IA</div>
+      <div class="feature-desc">Un moteur Python basé sur Random Forest analyse chaque transaction et détecte les tickets frauduleux avec 93% de précision.</div>
+      <div class="feature-badge">IA · Python</div>
+    </div>
+    <div class="feature-card reveal" style="--gradient:linear-gradient(90deg,#1565c0,#00e5a0)">
+      <div class="feature-icon fi-teal">⭐</div>
+      <div class="feature-title">Programme de fidélité</div>
+      <div class="feature-desc">Gagnez des points à chaque voyage, débloquez des réductions, et bénéficiez d'avantages exclusifs avec vos partenaires.</div>
+      <div class="feature-badge">Récompenses</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     TRANSPORT MODES
+══════════════════════════════════ -->
+<section id="modes">
+  <div class="modes-header">
+    <div class="section-tag reveal">Couverture nationale</div>
+    <h2 class="section-title reveal">Tous les modes de transport</h2>
+    <p class="section-desc reveal">TransitTN est la première et seule plateforme à intégrer l'ensemble du réseau tunisien.</p>
+  </div>
+
+  <div class="modes-row">
+    <div class="mode-tile reveal">
+      <div class="mode-emoji">🚌</div>
+      <div class="mode-name">Bus</div>
+      <div class="mode-tag">TRANSTU · SRTG</div>
+    </div>
+    <div class="mode-tile reveal">
+      <div class="mode-emoji">🚇</div>
+      <div class="mode-name">Métro</div>
+      <div class="mode-tag">Light Metro</div>
+    </div>
+    <div class="mode-tile reveal">
+      <div class="mode-emoji">🚂</div>
+      <div class="mode-name">Train</div>
+      <div class="mode-tag">SNCFT</div>
+    </div>
+    <div class="mode-tile reveal">
+      <div class="mode-emoji">🚐</div>
+      <div class="mode-name">Louage</div>
+      <div class="mode-tag">1er Digital</div>
+    </div>
+    <div class="mode-tile reveal">
+      <div class="mode-emoji">⛴</div>
+      <div class="mode-name">Batah</div>
+      <div class="mode-tag">Maritime</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     MODULES
+══════════════════════════════════ -->
+<section id="modules">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div class="modules-intro">
+      <div class="section-tag reveal">Architecture</div>
+      <h2 class="section-title reveal">12 modules · 6 domaines</h2>
+      <p class="section-desc reveal">Une architecture modulaire complète couvrant chaque aspect de la gestion du transport public.</p>
+    </div>
+
+    <div class="modules-grid">
+      <div class="module-card reveal">
+        <div class="mod-icon">👤</div>
+        <div class="mod-name">User & Authentification</div>
+        <div class="mod-member">Kacem Benbrahim</div>
+        <div class="mod-desc">Inscription, connexion, gestion des rôles et profils.</div>
+      </div>
+      <div class="module-card reveal">
+        <div class="mod-icon">📑</div>
+        <div class="mod-name">Documents Légaux</div>
+        <div class="mod-member">Kacem Benbrahim</div>
+        <div class="mod-desc">Gestion des contrats, CGU et documents réglementaires.</div>
+      </div>
+      <div class="module-card reveal">
+        <div class="mod-icon">🚍</div>
+        <div class="mod-name">Véhicules & Maintenance</div>
+        <div class="mod-member">Cyrine Merei</div>
+        <div class="mod-desc">Suivi de flotte, santé des véhicules, planification maintenance.</div>
+      </div>
+      <div class="module-card reveal">
+        <div class="mod-icon">🗺</div>
+        <div class="mod-name">Lignes & Horaires</div>
+        <div class="mod-member">Cyrine Merei</div>
+        <div class="mod-desc">Configuration des lignes, arrêts et horaires en temps réel.</div>
+      </div>
+      <div class="module-card reveal">
+        <div class="mod-icon">🏢</div>
+        <div class="mod-name">Opérateurs</div>
+        <div class="mod-member">Rayen Laouini</div>
+        <div class="mod-desc">Onboarding et gestion des sociétés de transport.</div>
+      </div>
+      <div class="module-card reveal">
+        <div class="mod-icon">🤝</div>
+        <div class="mod-name">Partenaires</div>
+        <div class="mod-member">Rayen Laouini</div>
+        <div class="mod-desc">Intégrations partenaires et accords commerciaux.</div>
+      </div>
+      <div class="module-card reveal">
+        <div class="mod-icon">🎫</div>
+        <div class="mod-name">Billets & QR Codes</div>
+        <div class="mod-member">Med Amine Bouderbela</div>
+        <div class="mod-desc">Émission de billets digitaux, génération QR et validation anti-fraude.</div>
+      </div>
+      <div class="module-card reveal">
+        <div class="mod-icon">💳</div>
+        <div class="mod-name">Paiement & Portefeuille</div>
+        <div class="mod-member">Med Amine Bouderbela</div>
+        <div class="mod-desc">D17 Wallet, carte bancaire et traitement des paiements.</div>
+      </div>
+      <div class="module-card reveal">
+        <div class="mod-icon">📋</div>
+        <div class="mod-name">Abonnements & Tarifs</div>
+        <div class="mod-member">Roudayna Sassi</div>
+        <div class="mod-desc">Passes mensuels, plans tarifaires et cycle de vie des abonnements.</div>
+      </div>
+      <div class="module-card reveal">
+        <div class="mod-icon">⭐</div>
+        <div class="mod-name">Programme de Fidélité</div>
+        <div class="mod-member">Roudayna Sassi</div>
+        <div class="mod-desc">Système de points, récompenses et engagement passagers.</div>
+      </div>
+      <div class="module-card reveal">
+        <div class="mod-icon">⚠️</div>
+        <div class="mod-name">Incidents & Terrain</div>
+        <div class="mod-member">Ayhem Slaimia</div>
+        <div class="mod-desc">Signalement incidents, coordination agents et réponse terrain.</div>
+      </div>
+      <div class="module-card reveal">
+        <div class="mod-icon">🔔</div>
+        <div class="mod-name">Notifications & Alertes</div>
+        <div class="mod-member">Ayhem Slaimia</div>
+        <div class="mod-desc">Notifications push, SMS et email en temps réel.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     ACTORS
+══════════════════════════════════ -->
+<section id="actors" style="max-width:1200px;margin:0 auto;padding:100px 60px;">
+  <div class="section-tag reveal">Acteurs du système</div>
+  <h2 class="section-title reveal">Conçu pour chacun</h2>
+  <p class="section-desc reveal">TransitTN sert quatre types d'acteurs avec des interfaces et des accès dédiés.</p>
+
+  <div class="actors-grid">
+    <div class="actor-card reveal">
+      <div class="actor-avatar av-admin">⚙️</div>
+      <div class="actor-name">Administrateur</div>
+      <div class="actor-desc">Gère l'ensemble de la plateforme, les utilisateurs, les opérateurs et toute la configuration système.</div>
+      <div class="actor-access">Accès : Tous les modules</div>
+    </div>
+    <div class="actor-card reveal">
+      <div class="actor-avatar av-pass">👤</div>
+      <div class="actor-name">Passager</div>
+      <div class="actor-desc">Utilise la plateforme pour acheter des billets, gérer ses abonnements et planifier ses trajets.</div>
+      <div class="actor-access">Billets · Abonnements · Trajets</div>
+    </div>
+    <div class="actor-card reveal">
+      <div class="actor-avatar av-agent">🦺</div>
+      <div class="actor-name">Agent Terrain</div>
+      <div class="actor-desc">Gère les incidents sur le terrain, valide les billets et assure la coordination opérationnelle.</div>
+      <div class="actor-access">Incidents · Véhicules</div>
+    </div>
+    <div class="actor-card reveal">
+      <div class="actor-avatar av-oper">🏢</div>
+      <div class="actor-name">Opérateur</div>
+      <div class="actor-desc">Société de transport qui gère ses lignes, sa flotte, ses horaires et ses incidents via un tableau de bord dédié.</div>
+      <div class="actor-access">Lignes · Véhicules · Incidents</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     AI SECTION
+══════════════════════════════════ -->
+<section id="ai" style="max-width:1200px;margin:0 auto;padding:100px 60px;">
+  <div class="ai-layout">
+    <div class="ai-visual reveal">
+      <div class="ai-score">
+        <div class="ai-score-num">93%</div>
+        <div class="ai-score-label">Précision de détection</div>
+      </div>
+      <div class="ai-bars">
+        <div class="ai-bar-item">
+          <div class="ai-bar-header">
+            <span class="ai-bar-label">Détection de fraude</span>
+            <span class="ai-bar-val">93%</span>
+          </div>
+          <div class="ai-bar-track"><div class="ai-bar-fill" style="width:93%"></div></div>
+        </div>
+        <div class="ai-bar-item">
+          <div class="ai-bar-header">
+            <span class="ai-bar-label">Précision ETA</span>
+            <span class="ai-bar-val">89%</span>
+          </div>
+          <div class="ai-bar-track"><div class="ai-bar-fill" style="width:89%"></div></div>
+        </div>
+        <div class="ai-bar-item">
+          <div class="ai-bar-header">
+            <span class="ai-bar-label">Optimisation itinéraires</span>
+            <span class="ai-bar-val">87%</span>
+          </div>
+          <div class="ai-bar-track"><div class="ai-bar-fill" style="width:87%"></div></div>
+        </div>
+        <div class="ai-bar-item">
+          <div class="ai-bar-header">
+            <span class="ai-bar-label">Satisfaction usagers</span>
+            <span class="ai-bar-val">↑25%</span>
+          </div>
+          <div class="ai-bar-track"><div class="ai-bar-fill" style="width:78%;background:linear-gradient(90deg,var(--cyan),var(--green))"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ai-content reveal">
+      <div class="section-tag">Intelligence Artificielle</div>
+      <h2 class="section-title" style="margin-bottom:8px;">IA au cœur<br>de TransitTN</h2>
+      <p style="font-size:14px;color:var(--gray);line-height:1.7;margin-bottom:28px;">Un moteur Python basé sur Random Forest intégré dans chaque décision critique de la plateforme.</p>
+
+      <div class="ai-feature">
+        <div class="ai-feat-icon">🔍</div>
+        <div>
+          <div class="ai-feat-title">Détection de fraude billettique</div>
+          <div class="ai-feat-desc">Analyse en temps réel de chaque transaction pour détecter les tickets falsifiés ou dupliqués. 93% de précision.</div>
+        </div>
+      </div>
+      <div class="ai-feature">
+        <div class="ai-feat-icon">⏱</div>
+        <div>
+          <div class="ai-feat-title">Prédiction des temps d'arrivée</div>
+          <div class="ai-feat-desc">Le modèle intègre trafic, météo, incidents et données historiques pour estimer l'ETA avec précision.</div>
+        </div>
+      </div>
+      <div class="ai-feature">
+        <div class="ai-feat-icon">🔀</div>
+        <div>
+          <div class="ai-feat-title">Suggestion d'itinéraires alternatifs</div>
+          <div class="ai-feat-desc">En cas d'incident, l'IA calcule automatiquement le meilleur itinéraire alternatif et notifie les passagers impactés.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     TECH STACK
+══════════════════════════════════ -->
+<section id="tech">
+  <div style="max-width:1100px;margin:0 auto;">
+    <div class="section-tag reveal">Architecture Technique</div>
+    <h2 class="section-title reveal">Stack moderne &<br>scalable</h2>
+    <p class="section-desc reveal">Déployée sur une infrastructure Cloud IaaS, la plateforme est conçue pour scaler avec la croissance du réseau tunisien.</p>
+
+    <div class="tech-grid">
+      <div class="tech-card reveal">
+        <div class="tech-layer">Frontend</div>
+        <div class="tech-name">Angular 17</div>
+        <div class="tech-role">Interface utilisateur réactive et moderne avec architecture MVVM.</div>
+        <div class="tech-pill-row">
+          <span class="tech-pill">TypeScript</span>
+          <span class="tech-pill">Node · Port 4200</span>
+        </div>
+      </div>
+      <div class="tech-card reveal">
+        <div class="tech-layer">Backend</div>
+        <div class="tech-name">Spring Boot 3</div>
+        <div class="tech-role">APIs REST robustes et logique métier avec architecture en couche.</div>
+        <div class="tech-pill-row">
+          <span class="tech-pill">Java</span>
+          <span class="tech-pill">Tomcat · Port 8080</span>
+        </div>
+      </div>
+      <div class="tech-card reveal">
+        <div class="tech-layer">Base de données</div>
+        <div class="tech-name">MySQL 8</div>
+        <div class="tech-role">Stockage relationnel fiable pour toutes les données métier.</div>
+        <div class="tech-pill-row">
+          <span class="tech-pill">SQL</span>
+          <span class="tech-pill">TCP/IP</span>
+        </div>
+      </div>
+      <div class="tech-card reveal">
+        <div class="tech-layer">Moteur IA</div>
+        <div class="tech-name">Python · Random Forest</div>
+        <div class="tech-role">Détection de fraude et prédictions avec machine learning avancé.</div>
+        <div class="tech-pill-row">
+          <span class="tech-pill">scikit-learn</span>
+          <span class="tech-pill">93% précision</span>
+        </div>
+      </div>
+      <div class="tech-card reveal">
+        <div class="tech-layer">Serveur</div>
+        <div class="tech-name">Nginx</div>
+        <div class="tech-role">Reverse proxy haute performance pour la gestion du trafic entrant.</div>
+        <div class="tech-pill-row">
+          <span class="tech-pill">Reverse Proxy</span>
+          <span class="tech-pill">Load Balancer</span>
+        </div>
+      </div>
+      <div class="tech-card reveal">
+        <div class="tech-layer">Infrastructure</div>
+        <div class="tech-name">Cloud IaaS</div>
+        <div class="tech-role">Scalabilité et disponibilité garanties sur infrastructure cloud souveraine.</div>
+        <div class="tech-pill-row">
+          <span class="tech-pill">Scalable</span>
+          <span class="tech-pill">Haute dispo</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     COMPARISON
+══════════════════════════════════ -->
+<section id="comparison" style="max-width:1100px;margin:0 auto;padding:100px 60px;">
+  <div class="section-tag reveal">Avantage compétitif</div>
+  <h2 class="section-title reveal">Ce que Moovit<br>ne sera jamais.</h2>
+  <p class="section-desc reveal">TransitTN est la seule solution combinant données locales, paiement digital, et gestion opérationnelle complète pour la Tunisie.</p>
+
+  <table class="comp-table reveal">
+    <thead>
+      <tr>
+        <th>Critère</th>
+        <th>RNTT</th>
+        <th>Tunismapper</th>
+        <th>Moovit</th>
+        <th>TransitTN</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Données en temps réel</td>
+        <td><span class="cross">✗</span></td>
+        <td><span class="cross">✗</span></td>
+        <td><span class="partial">~</span></td>
+        <td class="transit-col"><span class="check">✓</span></td>
+      </tr>
+      <tr>
+        <td>Paiement en ligne</td>
+        <td><span class="cross">✗</span></td>
+        <td><span class="cross">✗</span></td>
+        <td><span class="cross">✗</span></td>
+        <td class="transit-col"><span class="check">✓</span></td>
+      </tr>
+      <tr>
+        <td>Gestion opérateurs</td>
+        <td><span class="cross">✗</span></td>
+        <td><span class="cross">✗</span></td>
+        <td><span class="cross">✗</span></td>
+        <td class="transit-col"><span class="check">✓</span></td>
+      </tr>
+      <tr>
+        <td>Intégration Louage</td>
+        <td><span class="cross">✗</span></td>
+        <td><span class="cross">✗</span></td>
+        <td><span class="cross">✗</span></td>
+        <td class="transit-col"><span class="check">✓ 1er mondial</span></td>
+      </tr>
+      <tr>
+        <td>Données tunisiennes précises</td>
+        <td><span class="partial">~</span></td>
+        <td><span class="partial">~</span></td>
+        <td><span class="cross">✗</span></td>
+        <td class="transit-col"><span class="check">✓</span></td>
+      </tr>
+      <tr>
+        <td>Gestion incidents terrain</td>
+        <td><span class="cross">✗</span></td>
+        <td><span class="cross">✗</span></td>
+        <td><span class="cross">✗</span></td>
+        <td class="transit-col"><span class="check">✓</span></td>
+      </tr>
+      <tr>
+        <td>IA anti-fraude</td>
+        <td><span class="cross">✗</span></td>
+        <td><span class="cross">✗</span></td>
+        <td><span class="cross">✗</span></td>
+        <td class="transit-col"><span class="check">✓ 93%</span></td>
+      </tr>
+      <tr>
+        <td>Souveraineté des données</td>
+        <td><span class="cross">✗</span></td>
+        <td><span class="cross">✗</span></td>
+        <td><span class="cross">✗</span></td>
+        <td class="transit-col"><span class="check">✓ Local</span></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ══════════════════════════════════
+     SDG
+══════════════════════════════════ -->
+<section id="sdg">
+  <div class="sdg-header">
+    <div class="section-tag reveal">Impact</div>
+    <h2 class="section-title reveal">Objectifs de développement durable</h2>
+    <p class="section-desc reveal">TransitTN s'inscrit dans une vision de transport équitable, durable et innovant pour la Tunisie.</p>
+  </div>
+
+  <div class="sdg-row">
+    <div class="sdg-card reveal">
+      <div class="sdg-num">8</div>
+      <div class="sdg-title">Travail décent &amp; croissance</div>
+      <div class="sdg-desc">Création d'emplois et efficacité opérationnelle dans le secteur transport.</div>
+    </div>
+    <div class="sdg-card reveal">
+      <div class="sdg-num">9</div>
+      <div class="sdg-title">Innovation &amp; infrastructure</div>
+      <div class="sdg-desc">Modernisation de l'infrastructure de transport via l'innovation digitale.</div>
+    </div>
+    <div class="sdg-card reveal">
+      <div class="sdg-num">10</div>
+      <div class="sdg-title">Réduction des inégalités</div>
+      <div class="sdg-desc">Accès égal aux services de transport et à l'information pour tous.</div>
+    </div>
+    <div class="sdg-card reveal">
+      <div class="sdg-num">11</div>
+      <div class="sdg-title">Villes durables</div>
+      <div class="sdg-desc">Mobilité urbaine efficace, accessible et durable pour les citoyens.</div>
+    </div>
+    <div class="sdg-card reveal">
+      <div class="sdg-num" style="color:#4caf50">13</div>
+      <div class="sdg-title">Action climatique</div>
+      <div class="sdg-desc">Réduction des émissions CO₂ par l'optimisation du transport public.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     TEAM
+══════════════════════════════════ -->
+<section id="team" style="max-width:1100px;margin:0 auto;padding:100px 60px;">
+  <div class="section-tag reveal">Équipe</div>
+  <h2 class="section-title reveal">L'équipe APEX CLOUD</h2>
+  <p class="section-desc reveal">Six étudiants passionnés qui construisent l'avenir du transport tunisien.</p>
+
+  <div class="team-grid">
+    <div class="team-card reveal">
+      <div class="team-avatar">K</div>
+      <div class="team-name">Kacem Benbrahim</div>
+      <div class="team-role">Member 1</div>
+      <div class="team-modules">User & Auth · Documents Légaux</div>
+    </div>
+    <div class="team-card reveal">
+      <div class="team-avatar" style="background:linear-gradient(135deg,#00b4d8,#00e5a0)">C</div>
+      <div class="team-name">Cyrine Merei</div>
+      <div class="team-role">Member 2</div>
+      <div class="team-modules">Véhicules & Maintenance · Lignes & Horaires</div>
+    </div>
+    <div class="team-card reveal">
+      <div class="team-avatar" style="background:linear-gradient(135deg,#0d3d8a,#1565c0)">R</div>
+      <div class="team-name">Rayen Laouini</div>
+      <div class="team-role">Member 3</div>
+      <div class="team-modules">Opérateurs · Partenaires</div>
+    </div>
+    <div class="team-card reveal">
+      <div class="team-avatar" style="background:linear-gradient(135deg,#f59e0b,#ef4444)">A</div>
+      <div class="team-name">Med Amine Bouderbela</div>
+      <div class="team-role">Member 4</div>
+      <div class="team-modules">Billets & QR · Paiement & Portefeuille</div>
+    </div>
+    <div class="team-card reveal">
+      <div class="team-avatar" style="background:linear-gradient(135deg,#ec4899,#1565c0)">R</div>
+      <div class="team-name">Roudayna Sassi</div>
+      <div class="team-role">Member 5</div>
+      <div class="team-modules">Abonnements & Tarifs · Fidélité</div>
+    </div>
+    <div class="team-card reveal">
+      <div class="team-avatar" style="background:linear-gradient(135deg,#00e5a0,#00b4d8)">A</div>
+      <div class="team-name">Ayhem Slaimia</div>
+      <div class="team-role">Member 6</div>
+      <div class="team-modules">Incidents & Terrain · Notifications</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     CTA
+══════════════════════════════════ -->
+<section id="cta" style="position:relative;overflow:hidden;">
+  <div class="cta-glow"></div>
+  <h2 class="cta-title">
+    La Tunisie mérite un<br>
+    <span>transport intelligent.</span>
+  </h2>
+  <p class="cta-sub">Rejoignez la révolution digitale du transport public tunisien. Planifiez, payez, voyagez.</p>
+  <div class="cta-btns">
+    <a href="#features" class="btn-primary" style="font-size:15px;padding:16px 32px;">Découvrir la plateforme →</a>
+    <a href="#team" class="btn-outline" style="font-size:15px;padding:16px 32px;">Contacter l'équipe</a>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FOOTER
+══════════════════════════════════ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="#hero" class="footer-logo">
+        <div class="footer-logo-icon">T</div>
+        <div class="footer-logo-text">Transit<span>TN</span></div>
+      </a>
+      <p class="footer-tagline">La première plateforme nationale intelligente de transport public tunisien. Move. Connect. Simplify.</p>
+    </div>
+    <div class="footer-links-col">
+      <h4>Plateforme</h4>
+      <ul>
+        <li><a href="#features">Fonctionnalités</a></li>
+        <li><a href="#modules">Modules</a></li>
+        <li><a href="#ai">Intelligence Artificielle</a></li>
+        <li><a href="#tech">Stack Technique</a></li>
+      </ul>
+    </div>
+    <div class="footer-links-col">
+      <h4>Transport</h4>
+      <ul>
+        <li><a href="#modes">Bus & Métro</a></li>
+        <li><a href="#modes">Train SNCFT</a></li>
+        <li><a href="#modes">Louage</a></li>
+        <li><a href="#modes">Batah Maritime</a></li>
+      </ul>
+    </div>
+    <div class="footer-links-col">
+      <h4>Projet</h4>
+      <ul>
+        <li><a href="#actors">Acteurs</a></li>
+        <li><a href="#comparison">Comparatif</a></li>
+        <li><a href="#sdg">ODD / SDGs</a></li>
+        <li><a href="#team">Équipe APEX CLOUD</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025–2026 TransitTN · APEX CLOUD · Tous droits réservés.</div>
+    <div class="footer-flag">Made with ❤️ in <span>🇹🇳 Tunisia</span></div>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════
+     JAVASCRIPT
+══════════════════════════════════ -->
+<script>
+// Navbar scroll effect
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 50);
+});
+
+// Reveal on scroll
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => {
+        entry.target.classList.add('visible');
+      }, 80);
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+reveals.forEach(el => observer.observe(el));
+
+// Stagger child reveals
+document.querySelectorAll('.problem-grid, .features-grid, .modules-grid, .actors-grid, .modes-row, .tech-grid, .sdg-row, .team-grid').forEach(grid => {
+  grid.querySelectorAll('.reveal').forEach((card, i) => {
+    card.style.transitionDelay = `${i * 60}ms`;
+  });
+});
+</script>
+</body>
+</html>
